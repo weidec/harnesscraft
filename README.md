@@ -161,6 +161,18 @@ Read [docs/lessons.md](docs/lessons.md) for five short exercises with the exact 
 
 For the invariants and wire format, read [docs/architecture.md](docs/architecture.md).
 
+## Companion tools
+
+Five small tools built around the same message format and safety model:
+
+| Tool | What it does |
+|---|---|
+| [MockPilot](https://github.com/weidec/mockpilot) | Deterministic, OpenAI-compatible mock model server for agent tests |
+| [HarnessGate](https://github.com/weidec/harnessgate) | Policy-as-code approval gates for tool calls (`approve=gate.as_approval()`) |
+| [TraceScope](https://github.com/weidec/tracescope) | Validate and explain transcripts; catches orphan tool calls and broken pairing |
+| [ContextCrunch](https://github.com/weidec/contextcrunch) | Prune old context without splitting assistant tool calls from their results |
+| [SkillSentinel](https://github.com/weidec/skillsentinel) | Static quality/safety audit for Agent Skills |
+
 ## What is deliberately not here
 
 This is a first-principles core, not a production agent. Not yet included: streaming, context compaction, MCP, subagents, a sandbox/container runtime, rich diff patches, code indexing, or a GUI. Those are intentionally separate exercises; the point is that you can understand every line before adding them.
@@ -178,4 +190,3 @@ Requires Python 3.10+. Zero runtime dependencies.
 ## License
 
 MIT. Contributions and counterexamples welcome.
-
